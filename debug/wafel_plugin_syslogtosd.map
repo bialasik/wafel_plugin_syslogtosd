@@ -1,0 +1,420 @@
+Archive member included to satisfy reference by file (symbol)
+
+/opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-memset.o)
+                              bsp.o (memset)
+/opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-strncpy.o)
+                              bsp.o (strncpy)
+/opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-memcpy-stub.o)
+                              bsp.o (memcpy)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 bsp.o
+ .data          0x00000000        0x0 bsp.o
+ .bss           0x00000000        0x0 bsp.o
+ .debug_info    0x00000000      0x4b8 bsp.o
+ .debug_abbrev  0x00000000      0x211 bsp.o
+ .debug_loclists
+                0x00000000       0xfc bsp.o
+ .debug_aranges
+                0x00000000       0x20 bsp.o
+ .debug_rnglists
+                0x00000000       0x20 bsp.o
+ .debug_line    0x00000000      0x2b5 bsp.o
+ .debug_str     0x00000000      0x300 bsp.o
+ .comment       0x00000000       0x24 bsp.o
+ .debug_frame   0x00000000       0x38 bsp.o
+ .text          0x00000000        0x0 led.o
+ .data          0x00000000        0x0 led.o
+ .bss           0x00000000        0x0 led.o
+ .debug_info    0x00000000      0x124 led.o
+ .debug_abbrev  0x00000000       0xae led.o
+ .debug_loclists
+                0x00000000       0x32 led.o
+ .debug_aranges
+                0x00000000       0x20 led.o
+ .debug_rnglists
+                0x00000000       0x13 led.o
+ .debug_line    0x00000000      0x11c led.o
+ .debug_str     0x00000000      0x228 led.o
+ .comment       0x00000000       0x24 led.o
+ .debug_frame   0x00000000       0x28 led.o
+ .text          0x00000000        0x0 main.o
+ .data          0x00000000        0x0 main.o
+ .bss           0x00000000        0x0 main.o
+ .bss.wafel_SyscallTable
+                0x00000000      0x220 main.o
+ .debug_info    0x00000000      0x7b0 main.o
+ .debug_abbrev  0x00000000      0x2cd main.o
+ .debug_loclists
+                0x00000000      0x19b main.o
+ .debug_aranges
+                0x00000000       0x30 main.o
+ .debug_rnglists
+                0x00000000       0x4a main.o
+ .debug_line    0x00000000      0x3d6 main.o
+ .debug_str     0x00000000      0x419 main.o
+ .comment       0x00000000       0x24 main.o
+ .debug_frame   0x00000000       0x64 main.o
+ .data          0x00000000        0x0 crt0.o
+ .bss           0x00000000        0x0 crt0.o
+ .debug_line    0x00000000       0x4a crt0.o
+ .debug_line_str
+                0x00000000       0x80 crt0.o
+ .debug_info    0x00000000       0x24 crt0.o
+ .debug_abbrev  0x00000000       0x14 crt0.o
+ .debug_aranges
+                0x00000000       0x20 crt0.o
+ .debug_str     0x00000000       0x8c crt0.o
+ .text          0x00000000        0x0 /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-memset.o)
+ .data          0x00000000        0x0 /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-memset.o)
+ .comment       0x00000000       0x24 /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-memset.o)
+ .text          0x00000000        0x0 /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-strncpy.o)
+ .data          0x00000000        0x0 /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-strncpy.o)
+ .bss           0x00000000        0x0 /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-strncpy.o)
+ .comment       0x00000000       0x24 /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-strncpy.o)
+ .text          0x00000000        0x0 /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-memcpy-stub.o)
+ .data          0x00000000        0x0 /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-memcpy-stub.o)
+ .bss           0x00000000        0x0 /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-memcpy-stub.o)
+ .comment       0x00000000       0x24 /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-memcpy-stub.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00000200                        PROVIDE (__start__ = 0x200)
+                0x00000200                        . = __start__
+
+.text           0x00000200      0x6e8
+ *(.start)
+ .start         0x00000200       0x9c crt0.o
+                0x00000200                kern_entry
+                0x00000200                _start
+                0x00000204                mcp_entry
+                0x00000210                next_plugin
+ *(.text.unlikely .text.*_unlikely .text.unlikely.*)
+ *(.text.exit .text.exit.*)
+ *(.text.startup .text.startup.*)
+ *(.text.hot .text.hot.*)
+ *(.text .stub .text.* .gnu.linkonce.t.*)
+ .text.bspWrite
+                0x0000029c       0xf0 bsp.o
+                0x0000029c                bspWrite
+ .text.SetNotificationLED
+                0x0000038c       0x3c led.o
+                0x0000038c                SetNotificationLED
+ .text.led_thread
+                0x000003c8      0x1c4 main.o
+ .text.kern_main
+                0x0000058c        0x4 main.o
+                0x0000058c                kern_main
+ .text.mcp_main
+                0x00000590       0x50 main.o
+                0x00000590                mcp_main
+ .text          0x000005e0        0x4 crt0.o
+ .text.memset   0x000005e4       0xf4 /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-memset.o)
+                0x000005e4                memset
+ .text.strncpy  0x000006d8       0xdc /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-strncpy.o)
+                0x000006d8                strncpy
+ .text.memcpy   0x000007b4      0x130 /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-memcpy-stub.o)
+                0x000007b4                memcpy
+                0x000008e8                        . = ALIGN (0x8)
+ *fill*         0x000008e4        0x4 
+
+.glue_7         0x000008e8        0x0
+ .glue_7        0x000008e8        0x0 linker stubs
+
+.glue_7t        0x000008e8        0x0
+ .glue_7t       0x000008e8        0x0 linker stubs
+
+.vfp11_veneer   0x000008e8        0x0
+ .vfp11_veneer  0x000008e8        0x0 linker stubs
+
+.v4_bx          0x000008e8        0x0
+ .v4_bx         0x000008e8        0x0 linker stubs
+
+.fini           0x000008e8        0x0
+ *(.fini)
+                0x000008e8                        . = ALIGN (0x8)
+
+.plt            0x000008e8       0xe0
+ *(.plt)
+ .plt           0x000008e8       0xe0 bsp.o
+ *(.iplt)
+ .iplt          0x000009c8        0x0 bsp.o
+                0x000009c8                        . = ALIGN (0x8)
+                0x00000a00                        . = ALIGN (0x100)
+
+.rodata         0x00000a00       0x90
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata.bspWrite.str1.1
+                0x00000a00       0x8c bsp.o
+                                 0x28 (size before relaxing)
+ .rodata.SetNotificationLED.str1.1
+                0x00000a8c       0x14 led.o
+ .rodata.led_thread.str1.1
+                0x00000a8c       0x50 main.o
+                0x00000ae0                        . = ALIGN (0x8)
+ *fill*         0x00000a8c        0x4 
+
+.eh_frame_hdr   0x00000a90        0x0
+                0x00000a90                        __eh_frame_hdr_start = .
+ *(.eh_frame_hdr)
+ *(.eh_frame_entry .eh_frame_entry.*)
+                0x00000a90                        __eh_frame_hdr_end = .
+
+.eh_frame
+ *(.eh_frame)
+ *(.eh_frame.*)
+
+.gcc_except_table
+ *(.gcc_except_table .gcc_except_table.*)
+
+.gnu_extab
+ *(.gnu_extab*)
+                0x00000a90                        __dynamic_start__ = .
+
+.dynamic        0x00000a90       0x88
+ *(.dynamic)
+ .dynamic       0x00000a90       0x88 bsp.o
+                0x00000a90                _DYNAMIC
+
+.dynsym         0x00000b18      0x2e0
+ *(.dynsym)
+ .dynsym        0x00000b18      0x2e0 bsp.o
+
+.dynstr         0x00000df8      0x218
+ *(.dynstr)
+ .dynstr        0x00000df8      0x218 bsp.o
+
+.rel.dyn        0x00001010       0x88
+ .rel.got       0x00001010        0x0 bsp.o
+ .rel.plt       0x00001010       0x88 bsp.o
+ .rel.bss       0x00001098        0x0 bsp.o
+ .rel.data.rel.ro
+                0x00001098        0x0 bsp.o
+ .rel.iplt      0x00001098        0x0 bsp.o
+
+.rela.dyn
+ *(.rela.*)
+
+.interp         0x00001098       0x11
+ *(.interp)
+ .interp        0x00001098       0x11 bsp.o
+
+.hash           0x000010ac      0x154
+ *(.hash)
+ .hash          0x000010ac      0x154 bsp.o
+
+.gnu.hash
+ *(.gnu.hash)
+
+.gnu.version    0x00001200        0x0
+ *(.gnu.version)
+ .gnu.version   0x00001200        0x0 bsp.o
+
+.gnu.version_d  0x00001200        0x0
+ *(.gnu.version_d)
+ .gnu.version_d
+                0x00001200        0x0 bsp.o
+
+.gnu.version_r  0x00001200        0x0
+ *(.gnu.version_r)
+ .gnu.version_r
+                0x00001200        0x0 bsp.o
+
+.note.gnu.build-id
+                0x00001200       0x24
+ *(.note.gnu.build-id)
+ .note.gnu.build-id
+                0x00001200       0x24 linker stubs
+                0x00001300                        . = ALIGN (0x100)
+
+.eh_frame
+ *(.eh_frame)
+ *(.eh_frame.*)
+
+.gcc_except_table
+ *(.gcc_except_table .gcc_except_table.*)
+
+.gnu_extab
+ *(.gnu_extab*)
+
+.exception_ranges
+ *(.exception_ranges .exception_ranges*)
+
+.tdata          0x00001300        0x0
+                0x00001300                        __tdata_lma = .
+ *(.tdata .tdata.* .gnu.linkonce.td.*)
+                0x00001300                        . = ALIGN (0x8)
+                0x00001300                        __tdata_lma_end = .
+
+.tbss           0x00001300        0x0
+ *(.tbss .tbss.* .gnu.linkonce.tb.*)
+ *(.tcommon)
+                0x00001300                        . = ALIGN (0x8)
+
+.preinit_array  0x00001300        0x0
+                [!provide]                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end = .)
+
+.init_array     0x00001300        0x0
+                [!provide]                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+                [!provide]                        PROVIDE (__init_array_end = .)
+
+.fini_array     0x00001300        0x0
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(.fini_array)
+ *(SORT_BY_NAME(.fini_array.*))
+                [!provide]                        PROVIDE (__fini_array_end = .)
+
+.ctors
+ *crtbegin.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+
+.dtors
+ *crtbegin.o(.dtors)
+ *(EXCLUDE_FILE(*crtend.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+                0x00001300                        __got_start__ = .
+
+.got            0x00001300        0x0
+ *(.got)
+ .got           0x00001300        0x0 bsp.o
+ *(.igot)
+
+.got.plt        0x00001300       0x50
+ *(.got.plt)
+ .got.plt       0x00001300       0x50 bsp.o
+                0x00001300                _GLOBAL_OFFSET_TABLE_
+ *(.igot.plt)
+ .igot.plt      0x00001350        0x0 bsp.o
+                0x00001350                        __got_end__ = .
+
+.data           0x00001350        0x0
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data.rel.ro   0x00001350        0x0 bsp.o
+                0x00001350                        __bss_start__ = .
+
+.bss            0x00001350    0x14220
+ *(.dynbss)
+ .dynbss        0x00001350        0x0 bsp.o
+ *(.bss .bss.* .gnu.linkonce.b.*)
+ .bss.wafel_SyscallTable
+                0x00001350      0x220 bsp.o
+                0x00001350                wafel_SyscallTable
+ .bss.led_stack
+                0x00001570     0x4000 main.o
+ *(COMMON)
+                0x00005570                        . = ALIGN (0x8)
+                0x00005570                        __tls_start = .
+                0x00005570                        . = (. + (SIZEOF (.tdata) + SIZEOF (.tbss)))
+                0x00005570                        __tls_end = .
+                0x00005570                        __heap_start = .
+                0x00015570                        . = (. + 0x10000)
+ *fill*         0x00005570    0x10000 
+                0x00015570                        __heap_end = .
+                0x00015570                        __bss_end__ = .
+                0x00015570                        __end__ = ABSOLUTE (.)
+                0x00015600                        . = ALIGN (0x100)
+                0x00015600                        __argdata__ = ABSOLUTE (.)
+
+/DISCARD/
+ *(.group .comment .note)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges
+ *(.debug_aranges)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info
+ *(.debug_info)
+
+.debug_abbrev
+ *(.debug_abbrev)
+
+.debug_line
+ *(.debug_line)
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str
+ *(.debug_str)
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+LOAD /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libnosys.a
+LOAD bsp.o
+LOAD led.o
+LOAD main.o
+LOAD crt0.o
+START GROUP
+LOAD /opt/devkitpro/devkitARM/lib/gcc/arm-none-eabi/15.1.0/be/libgcc.a
+LOAD /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a
+LOAD /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libc.a
+LOAD /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libsysbase.a
+END GROUP
+OUTPUT(/Users/seler/Sources/wafel_plugin_syslogtosd/wafel_plugin_syslogtosd.elf elf32-bigarm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2a
+ .ARM.attributes
+                0x00000000       0x2c bsp.o
+ .ARM.attributes
+                0x0000002c       0x2c led.o
+ .ARM.attributes
+                0x00000058       0x2c main.o
+ .ARM.attributes
+                0x00000084       0x1b crt0.o
+ .ARM.attributes
+                0x0000009f       0x2a /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-memset.o)
+ .ARM.attributes
+                0x000000c9       0x2a /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-strncpy.o)
+ .ARM.attributes
+                0x000000f3       0x2a /opt/devkitpro/devkitARM/arm-none-eabi/lib/be/libg.a(libc_a-memcpy-stub.o)
